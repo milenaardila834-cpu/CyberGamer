@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Gamer - L'Invasion des Glitchs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <div class="status-bar">
+                <div class="mission-title">MISSION : CYBER-SENTINELLE</div>
+                <div class="timer">TEMPS RESTANT : <span id="time">45:00</span></div>
+            </div>
+            <div class="progress-steps">
+                <div class="step active" title="Mot de passe">🔐</div>
+                <div class="step" title="Phishing">📩</div>
+                <div class="step" title="2FA">📱</div>
+                <div class="step" title="Boss Final">⚔️</div>
+            </div>
+        </header>
+
+        <main id="game-screen">
+            <div class="glitch-overlay"></div>
+            <section class="enigma-box">
+                <h1 class="glitch-text" data-text="L'INVASION DES GLITCHS">L'INVASION DES GLITCHS</h1>
+                <p class="instruction">Étape 1 : Le créateur de Giga-World a été piraté ! Trouve le mot de passe ultra-robuste pour déverrouiller le serveur.</p>
+                
+                <div class="input-area">
+                    <input type="password" id="pw-input" placeholder="Entre le code secret...">
+                    <button onclick="checkPassword()" class="btn-action">DÉVERROUILLER</button>
+                </div>
+                <div id="feedback"></div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="tips">
+                <strong>INDICE :</strong> Un bon mot de passe, c'est comme une armure de haut niveau : +10 caractères, majuscules et symboles !
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html> 
